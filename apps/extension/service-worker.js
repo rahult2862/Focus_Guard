@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:4000/api/v1";
+const API_BASE = "https://focus-guard-api.onrender.com/api/v1";
 const POLICY_ALARM = "focusguard-policy-sync";
 const USAGE_ALARM = "focusguard-usage-flush";
 

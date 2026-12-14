@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:4000/api/v1";
+const API_BASE = "https://focus-guard-api.onrender.com/api/v1";
 const signedOut = document.getElementById("signed-out");
 const signedIn = document.getElementById("signed-in");
 const errorBox = document.getElementById("error");
